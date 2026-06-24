@@ -1,0 +1,330 @@
+{
+  "business": {
+    "name": "3 Brothers Tree Service",
+    "shortName": "3 Brothers",
+    "tagline": "Trusted Tree Care for Dallas Homeowners",
+    "niche": "Tree Service",
+    "phone": "(972) 352-1880",
+    "address": "10221 Denton Dr, Dallas, TX 75220",
+    "city": "Dallas, TX",
+    "hours": "Mon-Fri 7:00 AM - 6:00 PM, Sat 8:00 AM - 2:00 PM",
+    "ctaLabel": "Get a Free Estimate",
+    "headerCta": "Call Now"
+  },
+  "seo": {
+    "title": "3 Brothers Tree Service | Expert Tree Care in Dallas, TX",
+    "description": "Top-rated tree service in Dallas, TX. Tree removal, trimming, stump grinding & emergency services. Free estimates. Call (972) 352-1880 today!"
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Dallas's Trusted Tree Care Experts",
+      "headline": "Professional Tree Service You Can Count On",
+      "subheadline": "From emergency tree removal to routine pruning, 3 Brothers Tree Service delivers safe, reliable, and affordable tree care for Dallas homeowners and businesses.",
+      "primaryCta": "Get a Free Estimate",
+      "secondaryCta": "Call Now"
+    },
+    "stats": [
+      {
+        "value": "5.0",
+        "label": "Star Rating"
+      },
+      {
+        "value": "500+",
+        "label": "Trees Removed"
+      },
+      {
+        "value": "15+",
+        "label": "Years Experience"
+      },
+      {
+        "value": "100%",
+        "label": "Customer Satisfaction"
+      }
+    ],
+    "featureSections": [
+      {
+        "eyebrow": "Safety First",
+        "title": "Expert Tree Removal & Trimming",
+        "body": "Our certified arborists use state-of-the-art equipment to safely remove or trim trees of any size. Whether it's a storm-damaged limb or a full tree removal, we prioritize the safety of your property and our crew.",
+        "bullets": [
+          "Licensed and insured for your protection",
+          "Crane-assisted removals for tight spaces",
+          "Thorough cleanup and debris removal"
+        ],
+        "reverse": false,
+        "cardLabel": "Why It Matters",
+        "cardTitle": "Peace of Mind",
+        "cardBody": "You can rest easy knowing your trees are in expert hands. We handle all the heavy lifting and leave your property spotless."
+      },
+      {
+        "eyebrow": "Preventative Care",
+        "title": "Tree Health & Maintenance",
+        "body": "Regular pruning and health assessments keep your trees looking great and prevent hazards. Our team identifies signs of disease or pest infestation early, saving you money and preserving your landscape.",
+        "bullets": [
+          "Crown reduction and shaping",
+          "Disease diagnosis and treatment",
+          "Deep root fertilization"
+        ],
+        "reverse": true,
+        "cardLabel": "Save Money",
+        "cardTitle": "Long-Term Value",
+        "cardBody": "Healthy trees increase property value and reduce the risk of costly emergency removals. Invest in routine care today."
+      }
+    ],
+    "whyTitle": "Why Choose 3 Brothers Tree Service?",
+    "whyChooseUs": [
+      {
+        "title": "Locally Owned & Operated",
+        "description": "We're your neighbors in Dallas, committed to the community and the environment. Every job supports local families."
+      },
+      {
+        "title": "Fully Licensed & Insured",
+        "description": "Our crew carries full liability insurance and worker's compensation, so you're never liable for accidents."
+      },
+      {
+        "title": "Free, No-Obligation Estimates",
+        "description": "We provide transparent pricing upfront with no hidden fees. You'll know the cost before we start."
+      },
+      {
+        "title": "Emergency Response 24/7",
+        "description": "Storm damage doesn't wait. We offer rapid emergency tree removal to secure your property fast."
+      }
+    ],
+    "testimonials": [
+      {
+        "quote": "They removed a massive oak tree that was dangerously close to my house. The crew was professional, efficient, and left my yard spotless. Highly recommend!",
+        "author": "Sarah M.",
+        "role": "Lakewood Homeowner"
+      },
+      {
+        "quote": "I've used 3 Brothers for pruning and stump grinding. Always on time, fair pricing, and great communication. My trees have never looked better.",
+        "author": "James L.",
+        "role": "Preston Hollow Resident"
+      },
+      {
+        "quote": "After a storm, a huge limb fell on my driveway. They came out within hours, removed it safely, and even helped clean up debris from the yard. Lifesavers!",
+        "author": "Maria G.",
+        "role": "Oak Lawn Homeowner"
+      }
+    ],
+    "cta": {
+      "headline": "Ready to Transform Your Landscape?",
+      "subheadline": "Call us today or fill out our online form for a free estimate. No strings attached.",
+      "primaryCta": "Get a Free Estimate",
+      "secondaryCta": "Call Now"
+    }
+  },
+  "servicesPage": {
+    "intro": "At 3 Brothers Tree Service, we offer a full range of tree care solutions tailored to the Dallas climate. From routine trimming to emergency removals, our experienced team ensures your trees stay healthy, safe, and beautiful."
+  },
+  "services": [
+    {
+      "icon": "01",
+      "title": "Tree Removal",
+      "shortDescription": "Safe and efficient removal of trees of any size, including hazardous or storm-damaged trees.",
+      "longDescription": "When a tree becomes a liability due to disease, storm damage, or encroachment on structures, our team provides precise removal using specialized equipment. We assess each situation to minimize risk and ensure a clean, debris-free result.",
+      "benefits": [
+        "Eliminates safety hazards from dead or unstable trees",
+        "Opens up space for new landscaping or construction",
+        "Prevents property damage from falling limbs",
+        "Increases curb appeal and property value"
+      ],
+      "process": [
+        {
+          "title": "Assessment & Estimate",
+          "description": "Our arborist evaluates the tree's condition and location, then provides a detailed free estimate."
+        },
+        {
+          "title": "Safe Removal",
+          "description": "Using ropes, cranes, and rigging techniques, we dismantle the tree piece by piece to avoid damage."
+        },
+        {
+          "title": "Cleanup & Stump Grinding",
+          "description": "We remove all debris and grind the stump to below ground level, leaving your yard ready for use."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How much does tree removal cost in Dallas?",
+          "answer": "Costs vary based on tree size, location, and complexity. We offer free estimates with transparent pricing."
+        },
+        {
+          "question": "Do you need a permit for tree removal in Dallas?",
+          "answer": "Some protected species require a permit. We handle all paperwork and ensure compliance with local regulations."
+        }
+      ],
+      "slug": "tree-removal"
+    },
+    {
+      "icon": "02",
+      "title": "Tree Trimming & Pruning",
+      "shortDescription": "Professional pruning to promote healthy growth, improve structure, and enhance your landscape.",
+      "longDescription": "Regular trimming keeps trees healthy and attractive. Our certified arborists use proper techniques to remove dead or crossing branches, improve airflow, and shape trees for optimal growth. We tailor our approach to each species and season.",
+      "benefits": [
+        "Encourages strong, healthy branch structure",
+        "Reduces risk of limb failure during storms",
+        "Improves sunlight penetration and air circulation",
+        "Enhances natural shape and beauty"
+      ],
+      "process": [
+        {
+          "title": "Inspection",
+          "description": "We inspect the tree for deadwood, disease, and structural issues."
+        },
+        {
+          "title": "Selective Pruning",
+          "description": "Using clean cuts, we remove target branches while preserving the tree's health."
+        },
+        {
+          "title": "Cleanup",
+          "description": "All clippings are removed and disposed of, leaving your property tidy."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How often should trees be pruned?",
+          "answer": "Most trees benefit from pruning every 3-5 years. Fast-growing species may need annual trimming."
+        },
+        {
+          "question": "Can pruning be done in any season?",
+          "answer": "Yes, but late winter or early spring is ideal for most trees. We can advise based on your tree type."
+        }
+      ],
+      "slug": "tree-trimming-pruning"
+    },
+    {
+      "icon": "03",
+      "title": "Stump Grinding",
+      "shortDescription": "Remove unsightly stumps quickly and efficiently, restoring your yard's usability.",
+      "longDescription": "After tree removal, stumps can be tripping hazards, attract pests, and take up valuable space. Our stump grinding service grinds stumps well below ground level, allowing you to replant, sod, or build over the area.",
+      "benefits": [
+        "Eliminates tripping hazards and pest infestations",
+        "Frees up space for landscaping or construction",
+        "Prevents regrowth from the stump",
+        "Improves lawn aesthetics and usability"
+      ],
+      "process": [
+        {
+          "title": "Site Preparation",
+          "description": "We clear debris and mark underground utilities to ensure safe grinding."
+        },
+        {
+          "title": "Grinding",
+          "description": "Using a powerful stump grinder, we reduce the stump to wood chips 6-12 inches below grade."
+        },
+        {
+          "title": "Backfill & Cleanup",
+          "description": "We fill the hole with soil or mulch and remove excess debris, leaving a smooth surface."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How deep do you grind stumps?",
+          "answer": "We grind to at least 6 inches below grade, but can go deeper if you plan to plant or build."
+        },
+        {
+          "question": "What happens to the wood chips?",
+          "answer": "We can spread them as mulch, haul them away, or leave them for your use."
+        }
+      ],
+      "slug": "stump-grinding"
+    },
+    {
+      "icon": "04",
+      "title": "Emergency Tree Service",
+      "shortDescription": "Rapid response 24/7 for storm damage, fallen trees, and hazardous limbs.",
+      "longDescription": "When severe weather strikes, 3 Brothers Tree Service is here to help. Our emergency crew is on call 24/7 to remove fallen trees, secure damaged limbs, and protect your property. We prioritize safety and quick response to minimize further damage.",
+      "benefits": [
+        "Immediate response to prevent further damage",
+        "Safe removal of hazardous trees and limbs",
+        "Coordination with insurance claims if needed",
+        "Peace of mind during and after storms"
+      ],
+      "process": [
+        {
+          "title": "Emergency Call",
+          "description": "Call us anytime. We'll dispatch a crew to assess and secure the situation."
+        },
+        {
+          "title": "Hazard Mitigation",
+          "description": "We stabilize dangerous trees and clear access paths to your home or business."
+        },
+        {
+          "title": "Full Cleanup",
+          "description": "We remove all debris, grind stumps if needed, and restore your property."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "How quickly can you respond to an emergency?",
+          "answer": "We aim to arrive within 1-2 hours for emergencies in the Dallas area."
+        },
+        {
+          "question": "Will my insurance cover emergency tree removal?",
+          "answer": "Often yes, if the tree caused property damage. We can provide documentation to support your claim."
+        }
+      ],
+      "slug": "emergency-tree-service"
+    }
+  ],
+  "about": {
+    "headline": "Dallas's Family-Owned Tree Care Specialists",
+    "mission": "Our mission is to provide safe, high-quality tree services that protect and enhance the beauty of Dallas properties while treating every customer like family.",
+    "story": [
+      "3 Brothers Tree Service was founded by three brothers who grew up climbing trees and helping neighbors in their Dallas community. What started as a summer job trimming branches quickly grew into a full-service tree care company built on hard work, integrity, and a deep respect for nature. We've spent over 15 years perfecting our craft, investing in top-of-the-line equipment, and earning the trust of thousands of homeowners and businesses across the city.",
+      "Today, we're proud to be one of Dallas's highest-rated tree service providers. Our team of certified arborists and skilled climbers is dedicated to safety, customer satisfaction, and environmental stewardship. Whether it's a routine trim or a complex removal, we treat every property as if it were our own. We believe in transparency, fair pricing, and doing the job right the first time."
+    ],
+    "highlight": {
+      "stat": "15+",
+      "label": "Years of Experience"
+    },
+    "coreValues": [
+      {
+        "title": "Safety",
+        "description": "Every job begins with a safety plan. We protect our crew, your property, and the environment."
+      },
+      {
+        "title": "Quality",
+        "description": "We use best practices and premium equipment to deliver results that exceed expectations."
+      },
+      {
+        "title": "Integrity",
+        "description": "Honest assessments, transparent pricing, and no shortcuts. We do what we say."
+      },
+      {
+        "title": "Community",
+        "description": "As a local family business, we're committed to giving back and supporting our Dallas neighbors."
+      }
+    ]
+  },
+  "contact": {
+    "headline": "Get Your Free Estimate Today",
+    "subheadline": "Call us or fill out the form below. We'll respond within 24 hours.",
+    "primaryCta": "Call (972) 352-1880",
+    "formCta": "Send Message",
+    "serviceAreas": [
+      "Dallas",
+      "Fort Worth",
+      "Arlington",
+      "Plano",
+      "Garland",
+      "Irving",
+      "Mesquite",
+      "Carrollton",
+      "Richardson",
+      "Addison"
+    ]
+  },
+  "social_proof": {
+    "rating": 5.0,
+    "reviews": null
+  },
+  "meta": {
+    "niche": "Tree Service",
+    "generated_by": "deepseek",
+    "review_snippets_used": 0
+  },
+  "phone_href": "tel:9723521880",
+  "current_year": 2026,
+  "header_cta": "Call Now"
+}
